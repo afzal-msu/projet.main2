@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Network Information Viewer — Motu Patlu Theme</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app" class="dark">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">MP</div>
+        <div class="title">Network Information Viewer</div>
+      </div>
+      <div class="controls">
+        <input id="search" placeholder="Search cards..." />
+        <button id="refreshBtn" class="btn">Refresh</button>
+        <button id="exportBtn" class="btn primary">Export</button>
+      </div>
+    </header>
+
+    <main class="dashboard">
+      <section class="cards" id="cards">
+        <!-- Cards will be injected here -->
+      </section>
+      <aside class="sidebar">
+        <div class="card small">
+          <h3>Connection Status</h3>
+          <div id="status">Checking...</div>
+        </div>
+        <div class="card small">
+          <h3>Network Speed</h3>
+          <div id="speed">--</div>
+          <button id="speedTestBtn" class="btn">Run Speed Test</button>
+        </div>
+        <div class="card small">
+          <h3>Device Info</h3>
+          <div id="deviceInfo"></div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="statusbar">
+      <div id="statusBarLeft">Motu Patlu Cybersecurity Dashboard</div>
+      <div id="statusBarRight">Last update: <span id="lastUpdate">--</span></div>
+    </footer>
+
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <div class="loading-text">Scanning network... (cartoon mode)</div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

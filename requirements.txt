@@ -1,0 +1,5 @@
+# Web-only implementation: no Python requirements.
+# Optional (if you build a Python backend):
+# psutil
+# netifaces
+# requests
